@@ -5,7 +5,7 @@ $ git push origin main
 $ mvn release:clean
 $ mvn release:prepare
 $ git push origin vX.Y
-$ mvn:release:perform -P release-to-ossrh
+$ mvn release:perform -P release-to-ossrh
 $ git push origin main
 $ git checkout develop
 $ git merge main
